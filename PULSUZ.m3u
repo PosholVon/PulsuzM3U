@@ -26,7 +26,9 @@ https://warstv.metvmetv07.workers.dev/proxy?url=https://str.yodacdn.net/dunyatv/
 #EXTINF:-1,Ntv
 #EXTGRP:YODA
 https://warstv.metvmetv07.workers.dev/proxy?url=https://str2.yodacdn.net/ntv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoibnR2cG9wIiwiaXAiOiIxNjIuMTU4Ljk0LjEyMCIsInVhaCI6IjExYjdiNGMxYTI4MmI1M2UiLCJpYXQiOjE3OTU2MDk3MDEsImV4cCI6MTc5NTYxMTUwMSwianRpIjoiMjVlMzk1OGJiODAxZDMxNiJ9.rFcTSzxsniv5khdSAIyKSG82qqKHpNSEO7GiaSH42Ec&ch=0
-
+#EXTINF:-1,Ntv
+#EXTGRP:YODA
+http://88.99.66.6:8080/str.yodacdn.net/ntv/tracks-v1a1/mono.m3u8?token=f3215d55e722954033783f3dd4ea88b87c9a22e7-e81fa0fa6395f13455d0eddddc72eb33-1664271536-1664260736
 #EXTINF:-1,Kanal35
 #EXTGRP:YODA
 https://warstv.metvmetv07.workers.dev/proxy?url=https://str.yodacdn.net/kanal35/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMjEyLjQ3LjE0Mi4xOTAiLCJ1YWgiOiI1YTllZTczOTExNmNlMmUyIiwiaWF0IjoxNzk1NjEzMDkxLCJleHAiOjE3OTU2MTQ4OTEsImp0aSI6ImVmMGQ1MzdjMTgzNTAwYjEifQ.xEVv2PQjY3dHIAObrIwWRGWBGm4VCJ5iwsc-rkvHB_s
