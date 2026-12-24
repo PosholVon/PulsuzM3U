@@ -1,4 +1,11 @@
 #EXTM3U
+#EXTINF:-1,adanali
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/adanali.m3u8
+#EXTINF:-1, çiçek taksi 
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/cicek-taksi.m3u8
+#EXTINF:-1, Şaban 
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sabantv.m3u8
+
 #EXTINF:-1,Az tv
 #EXTGRP:YODA
 https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMjEyLjQ3LjE0Mi4xOTAiLCJ1YWgiOiI1YTllZTczOTExNmNlMmUyIiwiaWF0IjoxNzk1NjE2NDAxLCJleHAiOjE3OTU2MTgyMDEsImp0aSI6ImMyMzM0YmU5NmJkMjhmYTMifQ.9ez02EBGzZwZVL7HxmCdqmEKpoP6HPbBqXD6pSbjzUA
